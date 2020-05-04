@@ -23,6 +23,11 @@ GRANT ALL ON ProximityDB.* TO 'proximity';
 FLUSH PRIVILEGES;
 ```
 
+Switch to ProximityDB
+`use ProximityDB`
+
+Run the script provided in `schemas/database.sql` to initialize the schema.
+
 ## Confiure datasource
 
 figure out the IP
