@@ -44,7 +44,7 @@ define datasource in app server - for Tomcat add following to GlobalNamingResour
       auth="Container" 
       type="javax.sql.DataSource" 
       driverClassName="org.mariadb.jdbc.Driver" 
-      url="jdbc:mariadb://localhost:3306/ProximityDB" 
+      url="jdbc:mariadb://<the IP of DB container>:3306/ProximityDB" 
       username="proximity" 
       password="pass" 
       
