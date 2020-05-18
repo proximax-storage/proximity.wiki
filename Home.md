@@ -70,5 +70,6 @@ Make sure you have SSH configured for your github account
 ```bash
 git clone git@github.com:proximax-storage/go-xpx-dfms.git
 cd go-xpx-dfms
-docker run --rm -i -t -v "$PWD":/usr/src/myapp -v ~/.ssh:/root/.ssh -w /usr/src/myapp golang:1.14 ./install.sh
+docker run --rm -i -t -v "$PWD":/usr/src/myapp -v ~/.ssh:/root/.ssh -w /usr/src/myapp golang:1.14 bash
+> apt-get update && apt-get -y install sudo libssl-dev libxml2-dev libcurl4-openssl-dev && ./install.sh
 ```
