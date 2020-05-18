@@ -28,7 +28,7 @@ Switch to ProximityDB
 
 Run the script provided in `schemas/database.sql` to initialize the schema.
 
-## Confiure datasource
+## Configure datasource
 
 figure out the IP
 `docker inspect -f '{{range .NetworkSettings.Networks}}{{.IPAddress}}{{end}}' proximity-db`
@@ -61,4 +61,14 @@ add following to context.xml
               global="jdbc/ProximityDB"
               auth="Container"
               type="javax.sql.DataSource" />
+```
+
+## Start up DFMS node
+
+Make sure you have SSH configured for your github account
+
+```bash
+git clone git@github.com:proximax-storage/go-xpx-dfms.git
+cd go-xpx-dfms
+docker run --rm -i -t -v "$PWD":/usr/src/myapp -v ~/.ssh:/root/.ssh -w /usr/src/myapp golang:1.14 ./install.sh
 ```
